@@ -1,0 +1,5 @@
+recordings/
+polymc/
+*.AppImage
+auth_info/
+.env
